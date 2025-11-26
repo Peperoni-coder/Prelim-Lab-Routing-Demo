@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f6f7;
+  color: #222;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 30px;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+section, h2 {
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+img {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.passing {
+  color: #2e8b57;
+  font-weight: 500;
+}
+
+.failing {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+.box {
+  border-radius: 10px;
+  border: 1.5px solid #ddd;
+  margin: 15px auto 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
